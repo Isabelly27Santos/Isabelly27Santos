@@ -16,7 +16,7 @@ Hoje trabalho como Representante Pleno no Mercado Livre, mas o meu objetivo é r
 
 Site desenvolvido do zero para um hospital veterinário. Uso de HTML5, CSS3 e JavaScript, com foco em estruturação semântica, estilização, responsividade, manipulação do DOM e interatividade. Também utilizei bibliotecas externas como Font Awesome para ícones, Google Fonts para tipografia e Lottie para animações.
 
-- Site <a href="https://isabelly27santos.github.io/HTML-CSS/Clinica-Veterinaria-Quatro-Patas/index.html" target="_blank">Clínica Veterinária Quatro Patas</a>
+- Site <a href="https://isabelly27santos.github.io/Clinica-Veterinaria-Quatro-Patas/index.html" target="_blank">Clínica Veterinária Quatro Patas</a>
 
 ✨ **`Apaixonada por tecnologia e sempre aprendendo algo novo`**
 
